@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تحقق الآيات | Ayah Check</title>
+<meta name="description" content="الصق نص عربي وشوف أنهي آيات فيه، رقمها واسم السورة، وتأكد إن الكلمات مكتوبة صح.">
+<meta name="theme-color" content="#0f2a22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f2a22'/%3E%3Cpath d='M9 22V10l7 5 7-5v12' fill='none' stroke='%23e6c26a' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">تحقق الآيات <span class="en">Ayah Check</span></div>
+  <a class="back" href="https://eng-amer-karim.vercel.app/">← موقع بشمهندس عامر كريم</a>
+</header>
+<main>
+  <p class="lead">لما تكتب آية في فيديو أو بوست، اتأكد إنها مكتوبة صح ومنسوبة لمكانها الصح.</p>
+  <p id="state" class="state" role="status" aria-live="polite">بحمّل نص القرآن…</p>
+
+  <div class="tabs" role="tablist">
+    <button role="tab" id="t1" aria-selected="true" aria-controls="p1">دوّر على الآيات في نص</button>
+    <button role="tab" id="t2" aria-selected="false" aria-controls="p2">راجع آية على رقمها</button>
+  </div>
+
+  <section id="p1" role="tabpanel" aria-labelledby="t1">
+    <label for="text">النص (تشكيل أو بدون، عادي)</label>
+    <textarea id="text" rows="6" placeholder="مثال: قال تعالى الله لا اله الا هو الحي القيوم لا تاخذه سنة ولا نوم"></textarea>
+    <div class="row"><button id="go1" class="btn" disabled>دوّر</button><button id="ex1" class="btn ghost" type="button">جرّب مثال</button></div>
+    <div id="out1" aria-live="polite"></div>
+  </section>
+
+  <section id="p2" role="tabpanel" aria-labelledby="t2" hidden>
+    <label for="quote">الآية زي ما كاتبها</label>
+    <textarea id="quote" rows="4" placeholder="قل هو الله احد"></textarea>
+    <label for="ref">المكان (مثال: الإخلاص 1 أو 112:1 أو البقرة 255-257)</label>
+    <input id="ref" type="text" inputmode="text" autocomplete="off" placeholder="الإخلاص 1">
+    <div class="row"><button id="go2" class="btn" disabled>راجع</button></div>
+    <div id="out2" aria-live="polite"></div>
+  </section>
+</main>
+<footer>
+  <p class="small">نص القرآن من <a href="https://alquran.cloud/api" rel="noopener">AlQuran Cloud</a> (نص Tanzil). البرنامج بيقارن الحروف والكلمات من غير التشكيل، فمش بيراجع التشكيل. راجع المصحف قبل النشر.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

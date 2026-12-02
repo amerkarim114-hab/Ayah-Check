@@ -1,0 +1,9 @@
+{
+  "name": "ayah-check",
+  "version": "1.0.0",
+  "description": "Find which Quran verses a text quotes and check wording and references.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "engines": { "node": ">=20" }
+}
