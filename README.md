@@ -1,3 +1,11 @@
+<!-- ak-author -->
+<p align="center">
+  <a href="https://eng-amer-karim.vercel.app"><img src="author.png" width="88" height="88" alt="Eng. Amer Karim"></a><br>
+  <a href="https://eng-amer-karim.vercel.app"><b>Eng. Amer Karim</b> — Senior 2027 · One Day or Day One</a>
+</p>
+
+---
+
 # Ayah Check (تحقق الآيات)
 
 A small web tool for people who write Quran verses in posts and videos. Paste Arabic text and it finds which verses the text quotes (surah name and verse number), flags a wrong word, and checks a quote against a claimed reference.
